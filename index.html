@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ariana Desai — Mechanical Engineering Portfolio</title>
+<meta name="claude:search" content="A one-page mechanical engineering portfolio website with a solar race car hero, animated airflow lines and scroll reveals. Visitors scroll through eight project case studies with figure galleries, then experience, skills, education and contact. Clean white Apple-style layout with purple accents and black stat bands; a personal portfolio or resume site.">
+<meta name="description" content="Ariana Desai — mechanical engineer. Solar car aerodynamics, suspension and composites, CFD and turbulence analysis, autonomous robotics. M.S. Mechanical Engineering, Columbia University.">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Ariana Desai — Mechanical Engineering Portfolio">
+<meta property="og:description" content="Design · Analysis · Manufacturing · Leadership">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/car-1600.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236841df'/%3E%3Ctext x='32' y='42' font-family='-apple-system,Helvetica,Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EAD%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="img/car-1600.webp" imagesrcset="img/car-900.webp 900w, img/car-1600.webp 1600w" imagesizes="(min-width: 1100px) 1000px, 92vw">
+<style>:root{--ink:#1d1d1f;--muted:#6e6e73;--bg:#fff;--bg2:#f5f5f7;--p:#6841df;--p2:#512cc0;--p3:#b9a4ff;--line:#d2d2d7;--r:28px;--ease:cubic-bezier(.2,.7,.1,1);--font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:64px}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.47;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none}
+.wrap{width:min(1180px,100% - 44px);margin-inline:auto}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--p);margin-bottom:14px}
+.h2{font-size:clamp(40px,6.4vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:700}
+.h3{font-size:clamp(26px,3vw,36px);letter-spacing:-.025em;margin:80px 0 28px}
+.muted{color:var(--muted)}
+.grad{background:linear-gradient(100deg,var(--p) 10%,#c45cff 55%,#ff8a5b 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:clamp(19px,1.8vw,24px);color:var(--muted);max-width:760px;margin-top:24px;letter-spacing:-.02em}
+section{padding:clamp(96px,14vw,180px) 0}
+.alt{background:var(--bg2)}
+.dark{background:#000;color:#f5f5f7}
+.dark .muted,.dark .lede{color:#a1a1a6}
+.dark .eyebrow{color:var(--p3)}
+
+/* progress + nav */
+.progress{position:fixed;inset:0 0 auto;height:2px;z-index:60;background:linear-gradient(90deg,var(--p),#c45cff,#ff8a5b);transform-origin:0 50%;transform:scaleX(var(--sp,0))}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc(50% - 590px));background:rgba(255,255,255,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06);transition:background .4s,border-color .4s,color .4s}
+.nav.on-dark{background:rgba(0,0,0,.6);border-color:rgba(255,255,255,.08);color:#f5f5f7}
+.logo{font-weight:800;letter-spacing:-.04em;font-size:19px;display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--p);color:#fff}
+.links{display:flex;gap:clamp(14px,2.6vw,32px);font-size:14px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.links a{opacity:.8;transition:opacity .2s;white-space:nowrap}
+.links a:hover,.links a.active{opacity:1}
+.links a.active:not(.pill){color:var(--p)}
+.nav.on-dark .links a.active:not(.pill){color:var(--p3)}
+.pill{background:var(--ink);color:#fff;padding:6px 14px;border-radius:980px;opacity:1!important}
+.nav.on-dark .pill{background:#f5f5f7;color:#000}
+@media (max-width:640px){.links a:not(.pill):not([href="#work"]){display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:calc(52px + 9vh) 22px 4vh;overflow:hidden;text-align:center;isolation:isolate}
+.hero-glow{position:absolute;inset:auto -10% 0;height:75%;z-index:-2;background:radial-gradient(55% 55% at 50% 70%,rgba(104,65,223,.26),transparent 70%),radial-gradient(30% 35% at 78% 60%,rgba(255,138,91,.16),transparent 70%);filter:blur(10px);animation:breathe 9s ease-in-out infinite alternate}
+@keyframes breathe{to{transform:scale(1.08) translateY(-2%);opacity:.8}}
+.stream{position:absolute;left:0;right:0;bottom:6vh;width:100%;height:62vh;z-index:-1;opacity:.55}
+.sl{fill:none;stroke:url(#g);stroke-width:1.4;stroke-dasharray:260 1400;stroke-dashoffset:1660;animation:flow var(--t) linear var(--d) infinite}
+@keyframes flow{to{stroke-dashoffset:0}}
+.name{font-size:clamp(54px,13.5vw,196px);line-height:.92;letter-spacing:-.055em;font-weight:800;display:flex;justify-content:center;flex-wrap:wrap;column-gap:.22em}
+.name .w{display:inline-flex;white-space:nowrap}
+.name .w span{display:inline-block;opacity:.01;transform:translateY(.45em) rotate(4deg);filter:blur(12px);animation:rise 1.1s var(--ease) calc(.25s + var(--i)*.045s) forwards}
+@keyframes rise{to{opacity:1;transform:none;filter:blur(0)}}
+.hero-sub{margin-top:22px;font-size:clamp(17px,2vw,24px);color:var(--muted);letter-spacing:-.01em;display:flex;gap:.75em;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-sub i{width:6px;height:6px;border-radius:50%;background:var(--p);display:inline-block}
+.fade{opacity:0;transform:translateY(14px);animation:fadeup 1s var(--ease) var(--d,0s) forwards}
+@keyframes fadeup{to{opacity:1;transform:none}}
+.car-wrap{width:min(1000px,96vw,96vh);margin-top:auto;padding-top:4vh;mix-blend-mode:multiply}
+.car{width:100%;opacity:.01;transform:translateX(18vw) scale(.94);filter:blur(14px);animation:drive 1.8s var(--ease) .55s forwards}
+@media (max-width:640px){.car-wrap{width:150vw;margin-left:28vw;margin-bottom:6vh}.hero{padding-top:calc(52px + 7vh)}}
+@keyframes drive{to{opacity:1;transform:none;filter:blur(0)}}
+.scroll-cue{position:absolute;bottom:22px;left:50%;margin-left:-13px;width:26px;height:40px;border:2px solid rgba(0,0,0,.25);border-radius:14px}
+.scroll-cue span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--p);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{50%{transform:translateY(10px);opacity:.3}}
+
+/* statement */
+.statement{width:min(1100px,100% - 44px);margin-inline:auto}
+.big-words{font-size:clamp(30px,4.6vw,60px);line-height:1.12;letter-spacing:-.035em;font-weight:650}
+.big-words span{color:var(--ink)}
+
+/* stats */
+.stats{padding-bottom:0;overflow:hidden}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:64px;background:rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden}
+.stat{background:#000;padding:40px 32px 44px}
+.num{font-size:clamp(56px,7vw,96px);font-weight:700;letter-spacing:-.05em;line-height:1;background:linear-gradient(180deg,#fff 30%,#a58bff);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.stat p{color:#a1a1a6;margin-top:12px;max-width:260px}
+.marquee{margin-top:clamp(80px,10vw,140px);border-top:1px solid rgba(255,255,255,.1);padding:26px 0;overflow:hidden;mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee div{display:flex;width:max-content;animation:marq 48s linear infinite}
+.marquee span{font-size:clamp(22px,2.6vw,34px);font-weight:600;letter-spacing:-.02em;color:#6e6e73;padding:0 28px;white-space:nowrap}
+.marquee span:nth-child(3n+1){color:#f5f5f7}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media (max-width:820px){.stat-grid{grid-template-columns:repeat(2,1fr)}.stat{padding:28px 20px}}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:20px;margin-top:64px}
+.card{position:relative;grid-column:span 2;background:var(--bg2);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;isolation:isolate;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.card.c0,.card.c1{grid-column:span 3}
+.card.c6,.card.c7{grid-column:span 3}
+.card::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(104,65,223,.14),transparent 60%)}
+.card:hover::after{opacity:1}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(40,20,120,.35)}
+.card-img{aspect-ratio:16/10;background:#fff;display:grid;place-items:center;overflow:hidden}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-txt{padding:24px 28px 30px;position:relative}
+.card .idx{font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.card .cat{font-size:13px;color:var(--p);font-weight:600;margin-top:6px}
+.card h3{font-size:clamp(22px,2.2vw,28px);letter-spacing:-.025em;line-height:1.1;margin-top:6px}
+.card .tagline{color:var(--muted);margin-top:6px;font-size:16px}
+.arrow{position:absolute;right:22px;bottom:24px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#fff;font-size:18px;transition:transform .5s var(--ease),background .3s,color .3s}
+.card:hover .arrow{transform:rotate(-45deg);background:var(--p);color:#fff}
+@media (max-width:900px){.bento{grid-template-columns:1fr 1fr}.card,.card.c0,.card.c1,.card.c6,.card.c7{grid-column:span 1}}
+@media (max-width:600px){.bento{grid-template-columns:1fr}}
+
+/* case study */
+.case-head{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,56px);align-items:end}
+.big-idx{font-size:clamp(90px,16vw,220px);font-weight:800;line-height:.8;letter-spacing:-.06em;background:linear-gradient(180deg,var(--p) 0%,rgba(104,65,223,.08) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.case-tag{font-size:clamp(20px,2.2vw,28px);color:var(--muted);letter-spacing:-.02em;margin-top:10px;font-style:italic}
+.spec{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.spec>div{padding:26px 24px 8px 0}
+.spec>div+div{padding-left:24px;border-left:1px solid var(--line)}
+.spec h4,.recog h4,.skill h4,.courses h4,.volunteer h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;font-weight:600}
+.spec p,.spec li{font-size:15.5px;line-height:1.5}
+.spec li,.recog li,.courses li{position:relative;padding-left:16px;margin-bottom:8px}
+.spec li::before,.recog li::before,.courses li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--p);opacity:.75}
+.spec>div.role{background:linear-gradient(150deg,var(--p),var(--p2));color:#fff;border-radius:22px;padding:26px 26px 18px;border:0;margin:14px 0;box-shadow:0 24px 48px -28px rgba(81,44,192,.7)}
+.spec .role h4{color:#d9ceff}
+.spec .role li::before{background:#fff;opacity:.85}
+.spec>.role+div{border-left:0}
+.status{margin-top:16px;font-size:14px!important;color:var(--muted)}
+.status b{color:var(--ink);margin-right:6px}
+@media (max-width:980px){.spec{grid-template-columns:1fr 1fr}.spec>div:nth-child(3){border-left:0}.spec>div:not(.role){border-top:1px solid var(--line)}.spec>div.role{padding:26px 26px 18px;margin:14px 14px 14px 0}}
+@media (max-width:600px){.spec{grid-template-columns:1fr}.spec>div:not(.role),.spec>div+div:not(.role){padding-left:0;border-left:0}.spec>div.role{margin:14px 0}.case-head{grid-template-columns:1fr}}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px;grid-auto-flow:dense}
+.tile{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.alt .tile{box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.case:not(.alt) .tile{background:var(--bg2)}
+.case:not(.alt) .tile .zoom{background:#fff}
+.tile .zoom{display:block;width:100%;aspect-ratio:16/10;padding:14px;cursor:zoom-in;background:#fff;overflow:hidden}
+.tile .zoom img{width:100%;height:100%;object-fit:contain;transition:transform .9s var(--ease)}
+.tile:hover .zoom img{transform:scale(1.035)}
+.tile figcaption{font-size:14px;color:var(--muted);padding:14px 18px 18px;line-height:1.45}
+.tile.lead{grid-column:span 2;grid-row:span 2}
+.tile.lead .zoom{aspect-ratio:auto;flex:1;min-height:0}
+.outcome{background:linear-gradient(145deg,var(--p) 0%,var(--p2) 100%)!important;color:#fff;padding:30px 30px 34px;justify-content:flex-end;position:relative;overflow:hidden}
+.outcome::before{content:"";position:absolute;width:280px;height:280px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.28),transparent 70%)}
+.outcome .eyebrow{color:#d9ceff}
+.outcome p:last-child{font-size:18px;line-height:1.4;letter-spacing:-.015em}
+.gallery.four{grid-template-columns:repeat(4,1fr);margin-top:64px}
+.gallery.two{grid-template-columns:repeat(2,1fr);margin-top:0}
+.gallery.two .zoom{aspect-ratio:4/5}
+.dark .tile{background:#1c1c1e}
+.dark .tile figcaption{color:#a1a1a6}
+@media (max-width:900px){.gallery,.gallery.four{grid-template-columns:1fr 1fr}.tile.lead{grid-row:span 1}}
+@media (max-width:600px){.gallery,.gallery.four,.gallery.two{grid-template-columns:1fr}.tile.lead{grid-column:span 1}}
+
+/* recognition */
+.recog-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:26px 24px}
+.glass li{font-size:15px;color:#d2d2d7}
+.dark h4{color:#a1a1a6}
+@media (max-width:980px){.recog-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.recog-grid{grid-template-columns:1fr}}
+
+/* experience */
+.timeline{margin-top:64px;position:relative;--fill:0}
+.timeline::before,.timeline::after{content:"";position:absolute;left:180px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline::after{background:linear-gradient(var(--p),#c45cff);transform-origin:top;transform:scaleY(var(--fill))}
+.timeline li{display:grid;grid-template-columns:180px 1fr;gap:0 48px;padding:0 0 52px;position:relative}
+.timeline li::before{content:"";position:absolute;left:174px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--p);z-index:1}
+.timeline time{font-size:15px;font-weight:600;color:var(--p);padding-top:2px;font-variant-numeric:tabular-nums}
+.timeline h3{font-size:clamp(20px,2vw,26px);letter-spacing:-.022em;line-height:1.2}
+.org{color:var(--muted);margin:4px 0 12px}
+.timeline ul li{display:block;padding:0 0 0 16px;margin-bottom:6px;font-size:16px;color:#424245}
+.timeline ul li::before{left:0;top:.65em;width:6px;height:6px;border:0;border-radius:2px;background:var(--p);opacity:.7}
+.volunteer{margin-left:228px;padding:28px 30px;background:var(--bg2);border-radius:22px}
+.volunteer p+p{margin-top:8px}
+@media (max-width:760px){.timeline::before,.timeline::after{left:6px}.timeline li{grid-template-columns:1fr;padding-left:34px}.timeline li::before{left:0}.timeline time{margin-bottom:6px}.volunteer{margin-left:0}}
+
+/* skills */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:64px}
+.skill{background:#fff;border-radius:22px;padding:28px 28px 22px}
+.skill li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-bottom:16px;font-size:15.5px}
+.skill em,.lang em{font-style:normal;color:var(--p);font-weight:600;font-size:14px}
+.skill i,.lang i{grid-column:1/-1;height:4px;border-radius:4px;background:var(--bg2);position:relative;overflow:hidden}
+.skill i::after,.lang i::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,var(--p),#c45cff);transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease) .3s}
+.in .skill i::after,.skill.in i::after,.skill.in .lang i::after{transform:scaleX(var(--w))}
+.lang{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-bottom:16px;font-size:15.5px}
+.soft{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.soft span{padding:10px 18px;border-radius:980px;background:#fff;font-size:15px;font-weight:500}
+
+/* education */
+.edu-grid{display:grid;grid-template-columns:1fr 340px;gap:clamp(40px,6vw,96px);align-items:start}
+.degrees{margin-top:48px;display:grid;gap:4px}
+.deg{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.yr{font-size:28px;font-weight:700;letter-spacing:-.03em;color:var(--p)}
+.deg h3{font-size:clamp(19px,1.8vw,23px);letter-spacing:-.02em}
+.deg p{color:var(--muted)}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.courses li{font-size:15.5px}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.campus{border-radius:var(--r);overflow:hidden;position:sticky;top:90px}
+.campus img{width:100%}
+@media (max-width:980px){.edu-grid{grid-template-columns:1fr}.campus{display:none}.courses{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.courses{grid-template-columns:1fr}}
+
+/* contact */
+.contact{padding:clamp(110px,16vw,200px) 0 40px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;left:50%;top:30%;width:900px;height:900px;margin-left:-450px;border-radius:50%;background:radial-gradient(circle,rgba(104,65,223,.35),transparent 65%);filter:blur(20px);pointer-events:none}
+.mega{font-size:clamp(48px,9vw,132px);line-height:.98;letter-spacing:-.05em;font-weight:800;position:relative}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:48px;position:relative}
+.btn{padding:16px 26px;border-radius:980px;border:1px solid rgba(255,255,255,.22);font-size:17px;font-weight:500;transition:transform .4s var(--ease),background .3s}
+.btn:hover{transform:translateY(-3px);background:rgba(255,255,255,.08)}
+.btn.primary{background:#f5f5f7;color:#000;border-color:transparent}
+.btn.primary:hover{background:#fff}
+.foot{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;margin-top:clamp(100px,14vw,180px);padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#86868b;position:relative}
+
+/* lightbox */
+.lightbox{margin:auto;border:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;padding:5vh 5vw;display:none;place-items:center}
+.lightbox[open]{display:grid}
+.lightbox::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.lightbox figure{max-width:min(1400px,90vw);text-align:center;animation:pop .45s var(--ease)}
+.lightbox img{max-height:80vh;width:auto;margin:auto;border-radius:16px;background:#fff}
+.lightbox figcaption{color:#d2d2d7;margin-top:16px;font-size:15px}
+.close{position:fixed;top:18px;right:18px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:18px}
+@keyframes pop{from{opacity:0;transform:scale(.94)}}
+
+/* reveal */
+[data-r]{opacity:0;transform:translateY(36px);filter:blur(6px);transition:opacity 1s var(--ease) var(--d,0s),transform 1.1s var(--ease) var(--d,0s),filter 1s var(--ease) var(--d,0s)}
+[data-r].in{opacity:1;transform:none;filter:none}
+.no-js [data-r]{opacity:1;transform:none;filter:none}
+
+/* scroll-driven extras where supported */
+@supports (animation-timeline: view()){
+  .big-words span{color:rgba(29,29,31,.14);animation:lit linear both;animation-timeline:view();animation-range:cover 28% cover 42%}
+  @keyframes lit{to{color:var(--ink)}}
+  .car-wrap{animation:carout linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+  @keyframes carout{to{transform:translateX(-12vw) scale(1.12);opacity:.2}}
+  .hero-copy{animation:copyout linear both;animation-timeline:scroll(root);animation-range:0 70vh}
+  @keyframes copyout{to{transform:translateY(-12vh) scale(.94);opacity:0;filter:blur(8px)}}
+  .big-idx{animation:idx linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
+  @keyframes idx{from{transform:translateY(40%);opacity:0}}
+  .tile.lead .zoom img{animation:leadin linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+  @keyframes leadin{from{clip-path:inset(12% 12% 12% 12% round 22px);transform:scale(1.12)}}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .name span,.fade,.car,[data-r]{opacity:1!important;transform:none!important;filter:none!important}
+  .big-words span{color:var(--ink)!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#top" aria-label="Ariana Desai — home">AD</a>
+  <div class="links">
+    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact" class="pill">Contact</a>
+  </div>
+</nav><main>
+<header class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <svg class="stream" viewBox="0 0 1600 520" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6841df" stop-opacity="0"/><stop offset=".5" stop-color="#6841df"/><stop offset="1" stop-color="#b9a4ff" stop-opacity="0"/></linearGradient></defs>
+    <path class="sl" style="--d:0.00s;--t:5s" d="M-50 160 C 300 120, 520 60, 800 110 S 1300 180, 1700 150"/><path class="sl" style="--d:0.55s;--t:6s" d="M-50 198 C 300 158, 520 130, 800 144 S 1300 216, 1700 190"/><path class="sl" style="--d:1.10s;--t:7s" d="M-50 236 C 300 196, 520 120, 800 178 S 1300 252, 1700 230"/><path class="sl" style="--d:1.65s;--t:5s" d="M-50 274 C 300 234, 520 190, 800 212 S 1300 288, 1700 270"/><path class="sl" style="--d:2.20s;--t:6s" d="M-50 312 C 300 272, 520 180, 800 246 S 1300 324, 1700 310"/><path class="sl" style="--d:2.75s;--t:7s" d="M-50 350 C 300 310, 520 250, 800 280 S 1300 360, 1700 350"/><path class="sl" style="--d:3.30s;--t:5s" d="M-50 388 C 300 348, 520 240, 800 314 S 1300 396, 1700 390"/><path class="sl" style="--d:3.85s;--t:6s" d="M-50 426 C 300 386, 520 310, 800 348 S 1300 432, 1700 430"/><path class="sl" style="--d:4.40s;--t:7s" d="M-50 464 C 300 424, 520 300, 800 382 S 1300 468, 1700 470"/>
+  </svg>
+  <div class="hero-copy">
+    <p class="eyebrow fade" style="--d:.1s">Mechanical Engineering Portfolio · 2021–2026</p>
+    <h1 class="name" aria-label="Ariana Desai"><span class="w" aria-hidden="true"><span style="--i:0">A</span><span style="--i:1">r</span><span style="--i:2">i</span><span style="--i:3">a</span><span style="--i:4">n</span><span style="--i:5">a</span></span><span class="w" aria-hidden="true"><span style="--i:7">D</span><span style="--i:8">e</span><span style="--i:9">s</span><span style="--i:10">a</span><span style="--i:11">i</span></span></h1>
+    <p class="hero-sub fade" style="--d:.9s">Design <i></i> Analysis <i></i> Manufacturing <i></i> Leadership</p>
+  </div>
+  <div class="car-wrap">
+    <img class="car" src="img/car-1600.webp" srcset="img/car-900.webp 900w, img/car-1600.webp 1600w" sizes="(min-width: 1100px) 1000px, 92vw"
+      width="1600" height="738" alt="Render of the Gen. 2 Pacific Solar Car body with its solar array" fetchpriority="high" decoding="async">
+  </div>
+  <a class="scroll-cue fade" style="--d:1.6s" href="#about" aria-label="Scroll to content"><span></span></a>
+</header>
+<section class="statement" id="about">
+  <p class="eyebrow" data-r>About</p>
+  <p class="big-words"><span>Design-optimization–focused </span><span>mathematician </span><span>and </span><span>engineer. </span><span>Co-founder </span><span>of </span><span>the </span><span>first </span><span>solar </span><span>car </span><span>team </span><span>at </span><span>the </span><span>University </span><span>of </span><span>the </span><span>Pacific </span><span>— </span><span>from </span><span>first </span><span>sketch, </span><span>to </span><span>carbon-fiber </span><span>mold, </span><span>to </span><span>the </span><span>starting </span><span>line. </span><span>Now </span><span>pursuing </span><span>an </span><span>M.S. </span><span>in </span><span>Mechanical </span><span>Engineering </span><span>at </span><span>Columbia. </span></p>
+</section>
+<section class="stats dark">
+  <div class="wrap">
+    <p class="eyebrow" data-r>By the numbers</p>
+    <h2 class="h2" data-r>Built, tested, <span class="grad">raced.</span></h2>
+    <div class="stat-grid"><div class="stat" data-r style="--d:0.00s"><div class="num"><span data-count="15">15</span>%</div><p>Drag reduction through CAD, FEA &amp; CFD optimization</p></div><div class="stat" data-r style="--d:0.08s"><div class="num"><span data-count="400">400</span>+</div><p>Manufacturing hours saved</p></div><div class="stat" data-r style="--d:0.16s"><div class="num">$<span data-count="65">65</span>k+</div><p>Raised in monetary and in-kind support</p></div><div class="stat" data-r style="--d:0.24s"><div class="num"><span data-count="4">4</span>m²</div><p>Solar array integrated into the body</p></div><div class="stat" data-r style="--d:0.32s"><div class="num"><span data-count="2">2</span></div><p>Generations of solar-car bodywork</p></div><div class="stat" data-r style="--d:0.40s"><div class="num">$<span data-count="30">30</span>k</div><p>In merit awards &amp; fellowships</p></div></div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div><span>SolidWorks</span><span>ANSYS Fluent</span><span>ANSYS Workbench</span><span>SpaceClaim</span><span>Fusion</span><span>MATLAB</span><span>Python</span><span>C/C++</span><span>CFD</span><span>FEA</span><span>CAM</span><span>CNC · G-code</span><span>Carbon fiber layup</span><span>Composite molds</span><span>Laser cutting</span><span>3D printing</span><span>ETAS INCA</span><span>DTS Monaco</span><span>SolidWorks</span><span>ANSYS Fluent</span><span>ANSYS Workbench</span><span>SpaceClaim</span><span>Fusion</span><span>MATLAB</span><span>Python</span><span>C/C++</span><span>CFD</span><span>FEA</span><span>CAM</span><span>CNC · G-code</span><span>Carbon fiber layup</span><span>Composite molds</span><span>Laser cutting</span><span>3D printing</span><span>ETAS INCA</span><span>DTS Monaco</span></div></div>
+</section>
+<section class="work" id="work">
+  <div class="wrap">
+    <p class="eyebrow" data-r>Selected work</p>
+    <h2 class="h2" data-r>Eight projects.<br><span class="muted">From airflow to outreach.</span></h2>
+    <div class="bento"><a class="card c0" href="#body" data-r style="--d:0.00s"><div class="card-img"><img src="img/body-5-0.webp" width="331" height="233" alt="Gen. 2, completed solar car at 2025 Formula Sun Grand Prix in Bowling Green, Kentucky" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">01</span><p class="cat">Pacific Solar Car · Aerodynamics &amp; Composites</p><h3>Solar Car Body</h3><p class="tagline">Balancing aerodynamic efficiency and manufacturability</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c1" href="#suspension" data-r style="--d:0.08s"><div class="card-img"><img src="img/suspension-4-0.webp" width="968" height="699" alt="Partial rear suspension assembly" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">02</span><p class="cat">Pacific Solar Car · Vehicle Dynamics</p><h3>Solar Car Suspension</h3><p class="tagline">Designing to compete</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c2" href="#aero" data-r style="--d:0.16s"><div class="card-img"><img src="img/aero-2-3.webp" width="283" height="158" alt="Wake formation behind vehicle without tail adjustment" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">03</span><p class="cat">External Aerodynamics · CFD</p><h3>Angle of Attack Analysis</h3><p class="tagline">Perfecting previous designs</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c3" href="#battery" data-r style="--d:0.00s"><div class="card-img"><img src="img/battery-7-0.webp" width="331" height="233" alt="Assembled battery module from 2024/Gen. 1 solar car" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">04</span><p class="cat">Heat Transfer · Testing</p><h3>Solar Car Battery Cooling</h3><p class="tagline">Passive cooling techniques</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c4" href="#pyth" data-r style="--d:0.08s"><div class="card-img"><img src="img/pyth-6-0.webp" width="308" height="233" alt="Exploded assembly view of the PYTH autonomous tour guide and campus assistant" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">05</span><p class="cat">Robotics · Composites</p><h3>Autonomous Rover ‘PYTH’</h3><p class="tagline">Accessible guidance from A to B</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c5" href="#turbulence" data-r style="--d:0.16s"><div class="card-img"><img src="img/turbulence-1-2.webp" width="734" height="466" alt="Instantaneous streamwise velocity u₁ on an x₃-constant plane" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">06</span><p class="cat">Research · Fluid Mechanics</p><h3>Turbulence Analysis</h3><p class="tagline">Open-channel flow data analysis</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c6" href="#sponsor" data-r style="--d:0.00s"><div class="card-img"><img src="img/sponsor-3-4.webp" width="849" height="474" alt="Team members and I rented a U-Haul to collect our largest donation secured to date: 92 m² of carbon fiber" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">07</span><p class="cat">Leadership · Fundraising</p><h3>Sponsorship and Outreach</h3><p class="tagline">Managing and funding a new project</p></div><span class="arrow" aria-hidden="true">↘</span></a><a class="card c7" href="#hackathon" data-r style="--d:0.08s"><div class="card-img"><img src="img/hackathon-8-1.webp" width="595" height="262" alt="Our five-person team, composed of Pacific Solar Car members, accepting the second-place award for the multimedia competition" loading="lazy" decoding="async"></div><div class="card-txt"><span class="idx">08</span><p class="cat">Competition · 2nd Place</p><h3>H2O Hackathon Project</h3><p class="tagline">Theme: Hack the Flood</p></div><span class="arrow" aria-hidden="true">↘</span></a></div>
+  </div>
+</section>
+<section class="case" id="body">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">01</span>
+      <div>
+        <p class="eyebrow" data-r>Pacific Solar Car · Aerodynamics &amp; Composites</p>
+        <h2 class="h2" data-r>Solar Car Body</h2>
+        <p class="case-tag" data-r>Balancing aerodynamic efficiency and manufacturability</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Reduce aerodynamic drag on an endurance-focused solar vehicle while preserving enough area on the upper body for the solar array.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>4 m² solar-array minimum area</li><li>Minimize aerodynamic energy losses</li><li>Manufacture large composite body components with limited resources</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Aerodynamic design and manufacturing lead for both generations of the solar car</li><li>Performed CFD analysis to evaluate design</li><li>Coordinated development timelines</li><li>Improved composite tooling process between the 2024 and 2025 designs</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>CAM/CFD with SolidWorks/Fusion/ANSYS</li><li>Composite mold design to ease the manufacturing process</li><li>Carbon fiber part manufacturing</li></ul><p class="status"><b>Status</b> Gen. 1 and Gen. 2 completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Gen. 2, completed solar car at 2025 Formula Sun Grand Prix in Bowling Green, Kentucky"><img src="img/body-5-0.webp" width="331" height="233" alt="Gen. 2, completed solar car at 2025 Formula Sun Grand Prix in Bowling Green, Kentucky" loading="lazy" decoding="async"></button><figcaption>Gen. 2, completed solar car at 2025 Formula Sun Grand Prix in Bowling Green, Kentucky</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: 2025 (Gen. 2) solar car body model"><img src="img/body-5-1.webp" width="283" height="124" alt="2025 (Gen. 2) solar car body model" loading="lazy" decoding="async"></button><figcaption>2025 (Gen. 2) solar car body model</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Solar array layout covering a total of 4 m²"><img src="img/body-5-2.webp" width="275" height="132" alt="Solar array layout covering a total of 4 m²" loading="lazy" decoding="async"></button><figcaption>Solar array layout covering a total of 4 m²</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: First mold design (positive mold from 2024); Gen. 1 vehicle"><img src="img/body-5-3.webp" width="283" height="158" alt="First mold design (positive mold from 2024); Gen. 1 vehicle" loading="lazy" decoding="async"></button><figcaption>First mold design (positive mold from 2024); Gen. 1 vehicle</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>Produced two generations of solar-car bodywork, progressing from the team&#x27;s first competition vehicle to an improved 2025 design with refined aerodynamic and manufacturing methods.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Gen. 1 solar car at 2024 competition; the first composite of this size produced at the University of the Pacific"><img src="img/body-5-4.webp" width="283" height="158" alt="Gen. 1 solar car at 2024 competition; the first composite of this size produced at the University of the Pacific" loading="lazy" decoding="async"></button><figcaption>Gen. 1 solar car at 2024 competition; the first composite of this size produced at the University of the Pacific</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Improved mold design (negative mold for 2025 car); Gen. 2 vehicle"><img src="img/body-5-5.webp" width="283" height="158" alt="Improved mold design (negative mold for 2025 car); Gen. 2 vehicle" loading="lazy" decoding="async"></button><figcaption>Improved mold design (negative mold for 2025 car); Gen. 2 vehicle</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Assembled lower body mold for Gen. 2 vehicle"><img src="img/body-5-6.webp" width="283" height="158" alt="Assembled lower body mold for Gen. 2 vehicle" loading="lazy" decoding="async"></button><figcaption>Assembled lower body mold for Gen. 2 vehicle</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: De-molding of the Gen. 2 upper body panel (solar cell mounting piece); 2025"><img src="img/body-5-7.webp" width="283" height="158" alt="De-molding of the Gen. 2 upper body panel (solar cell mounting piece); 2025" loading="lazy" decoding="async"></button><figcaption>De-molding of the Gen. 2 upper body panel (solar cell mounting piece); 2025</figcaption></figure></div>
+  </div>
+</section>
+<section class="case alt" id="suspension">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">02</span>
+      <div>
+        <p class="eyebrow" data-r>Pacific Solar Car · Vehicle Dynamics</p>
+        <h2 class="h2" data-r>Solar Car Suspension</h2>
+        <p class="case-tag" data-r>Designing to compete</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Design a suspension system for an unusual wheelbase that remains stable and predictable through a dynamic competition.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>Three-wheeled drivetrain</li><li>600 lb expected vehicle loading</li><li>Stability in corners with dynamic loading</li><li>Very limited funding and tooling available</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Sole design lead; responsible for mathematical and CAD modeling of suspension components for the vehicle</li><li>Created timeline for the project with respect to many other components</li><li>Designed with manufacturability in mind</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>Suspension kinematics and dynamics</li><li>CAD, FEA, and CAM with SolidWorks/Fusion</li><li>Thread tapping and G-code programming</li><li>Project planning and subsystem integration</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Partial rear suspension assembly"><img src="img/suspension-4-0.webp" width="968" height="699" alt="Partial rear suspension assembly" loading="lazy" decoding="async"></button><figcaption>Partial rear suspension assembly</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Positioning of front suspension in vehicle context"><img src="img/suspension-4-1.webp" width="619" height="470" alt="Positioning of front suspension in vehicle context" loading="lazy" decoding="async"></button><figcaption>Positioning of front suspension in vehicle context</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Partial front suspension assembly"><img src="img/suspension-4-2.webp" width="654" height="474" alt="Partial front suspension assembly" loading="lazy" decoding="async"></button><figcaption>Partial front suspension assembly</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Geometric roll center definition utilized (source: Milliken, W. F., &amp; Milliken, D. L. (1995). Race car vehicle dynamics. SAE International.)"><img src="img/suspension-4-3.webp" width="849" height="309" alt="Geometric roll center definition utilized (source: Milliken, W. F., &amp; Milliken, D. L. (1995). Race car vehicle dynamics. SAE International.)" loading="lazy" decoding="async"></button><figcaption>Geometric roll center definition utilized (source: Milliken, W. F., &amp; Milliken, D. L. (1995). Race car vehicle dynamics. SAE International.)</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>The 2025 solar car met all competition suspension requirements. Although full adjustability was not implemented, the team retained the drawings and design plans for future development.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Initial mathematical implementation of concepts from Milliken and Milliken"><img src="img/suspension-4-4.webp" width="825" height="448" alt="Initial mathematical implementation of concepts from Milliken and Milliken" loading="lazy" decoding="async"></button><figcaption>Initial mathematical implementation of concepts from Milliken and Milliken</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Initial construction of steering knuckle, chassis-side"><img src="img/suspension-4-5.webp" width="477" height="412" alt="Initial construction of steering knuckle, chassis-side" loading="lazy" decoding="async"></button><figcaption>Initial construction of steering knuckle, chassis-side</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Initial construction of steering knuckle, wheel-side"><img src="img/suspension-4-6.webp" width="435" height="407" alt="Initial construction of steering knuckle, wheel-side" loading="lazy" decoding="async"></button><figcaption>Initial construction of steering knuckle, wheel-side</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Suspension and subframe assembly"><img src="img/suspension-4-7.webp" width="849" height="474" alt="Suspension and subframe assembly" loading="lazy" decoding="async"></button><figcaption>Suspension and subframe assembly</figcaption></figure></div>
+  </div>
+</section>
+<section class="case" id="aero">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">03</span>
+      <div>
+        <p class="eyebrow" data-r>External Aerodynamics · CFD</p>
+        <h2 class="h2" data-r>Angle of Attack Analysis</h2>
+        <p class="case-tag" data-r>Perfecting previous designs</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Evaluate how rear-body geometry and vehicle pitch influence the aerodynamic performance of a solar race car to inform adjustments.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>2 rear-body configurations, 3 pitch angles</li><li>Need for consistent geometry/meshing</li><li>Comparison of drag, downforce, and wake behavior</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Repaired/defeatured the original vehicle CAD</li><li>Developed a watertight half-model domain to reduce computational cost</li><li>Ran 6 SS RANS CFD cases in ANSYS Fluent</li><li>Compared drag, downforce, pressure, velocity, turbulence, and wake structure</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>External aerodynamics</li><li>CFD with ANSYS, CAD repair with SpaceClaim</li><li>Meshing and convergence assessment</li><li>Comparative technical analysis</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Wake formation behind vehicle without tail adjustment"><img src="img/aero-2-3.webp" width="283" height="158" alt="Wake formation behind vehicle without tail adjustment" loading="lazy" decoding="async"></button><figcaption>Wake formation behind vehicle without tail adjustment</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Turbulent kinetic energy plot of vehicle without “spoiler” component"><img src="img/aero-2-0.webp" width="331" height="233" alt="Turbulent kinetic energy plot of vehicle without “spoiler” component" loading="lazy" decoding="async"></button><figcaption>Turbulent kinetic energy plot of vehicle without “spoiler” component</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: 2025 Solar Car geometry"><img src="img/aero-2-1.webp" width="283" height="145" alt="2025 Solar Car geometry" loading="lazy" decoding="async"></button><figcaption>2025 Solar Car geometry</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Geometry being adjusted and repaired in ANSYS SpaceClaim"><img src="img/aero-2-2.webp" width="283" height="148" alt="Geometry being adjusted and repaired in ANSYS SpaceClaim" loading="lazy" decoding="async"></button><figcaption>Geometry being adjusted and repaired in ANSYS SpaceClaim</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>Although I completed this analysis after leaving the Pacific Solar Car team, I shared the results with the current team to help inform future design decisions.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Wake formation behind vehicle without tail geometry addition"><img src="img/aero-2-4.webp" width="283" height="158" alt="Wake formation behind vehicle without tail geometry addition" loading="lazy" decoding="async"></button><figcaption>Wake formation behind vehicle without tail geometry addition</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Drag coefficient convergence plot"><img src="img/aero-2-5.webp" width="237" height="157" alt="Drag coefficient convergence plot" loading="lazy" decoding="async"></button><figcaption>Drag coefficient convergence plot</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Drag coefficient versus vehicle pitch angle"><img src="img/aero-2-6.webp" width="250" height="156" alt="Drag coefficient versus vehicle pitch angle" loading="lazy" decoding="async"></button><figcaption>Drag coefficient versus vehicle pitch angle</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: “Spoiler-added” velocity plot"><img src="img/aero-2-7.webp" width="283" height="158" alt="“Spoiler-added” velocity plot" loading="lazy" decoding="async"></button><figcaption>“Spoiler-added” velocity plot</figcaption></figure></div>
+  </div>
+</section>
+<section class="case alt" id="battery">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">04</span>
+      <div>
+        <p class="eyebrow" data-r>Heat Transfer · Testing</p>
+        <h2 class="h2" data-r>Solar Car Battery Cooling</h2>
+        <p class="case-tag" data-r>Passive cooling techniques</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Compare possible passive cooling methods for the solar car against expected power draw and perform analysis to inform project choices.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>FSGP/ASC competition cooling regulations</li><li>Vehicle-speed-dependent cooling analysis</li><li>Balancing thermal management/venting against aerodynamic power consumption</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Modeled airflow through various battery-cell arrangements and module configurations</li><li>Collected vehicle data through coast-down testing for power consumption analysis</li><li>Estimated heat-transfer coefficients and created design curves</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>Heat transfer, fluid mechanics, and CFD</li><li>Experimental testing and data collection</li><li>Analytical heat transfer calculations and simulation validation</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Assembled battery module from 2024/Gen. 1 solar car"><img src="img/battery-7-0.webp" width="331" height="233" alt="Assembled battery module from 2024/Gen. 1 solar car" loading="lazy" decoding="async"></button><figcaption>Assembled battery module from 2024/Gen. 1 solar car</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Module and busbar configuration considered for the solar car"><img src="img/battery-7-1.webp" width="283" height="158" alt="Module and busbar configuration considered for the solar car" loading="lazy" decoding="async"></button><figcaption>Module and busbar configuration considered for the solar car</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Battery array considered for the 2024 solar car"><img src="img/battery-7-2.webp" width="283" height="158" alt="Battery array considered for the 2024 solar car" loading="lazy" decoding="async"></button><figcaption>Battery array considered for the 2024 solar car</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Staggered battery module layout tested (top view)"><img src="img/battery-7-3.webp" width="283" height="158" alt="Staggered battery module layout tested (top view)" loading="lazy" decoding="async"></button><figcaption>Staggered battery module layout tested (top view)</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>Compared layouts and conditions to better understand the relationship between airflow, heat transfer, speed, and power consumption, providing a basis for future battery-pack thermal design.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: In-line battery module layout tested (top view)"><img src="img/battery-7-4.webp" width="256" height="156" alt="In-line battery module layout tested (top view)" loading="lazy" decoding="async"></button><figcaption>In-line battery module layout tested (top view)</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Graphic produced to compare fluid flow through varying module layouts"><img src="img/battery-7-5.webp" width="249" height="154" alt="Graphic produced to compare fluid flow through varying module layouts" loading="lazy" decoding="async"></button><figcaption>Graphic produced to compare fluid flow through varying module layouts</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Plot comparing the effect of strain rate on temperature"><img src="img/battery-7-6.webp" width="166" height="157" alt="Plot comparing the effect of strain rate on temperature" loading="lazy" decoding="async"></button><figcaption>Plot comparing the effect of strain rate on temperature</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Left: drag coefficient and power consumption; right: vehicle-speed guidance for coast-down testing"><img src="img/battery-7-7.webp" width="283" height="119" alt="Left: drag coefficient and power consumption; right: vehicle-speed guidance for coast-down testing" loading="lazy" decoding="async"></button><figcaption>Left: drag coefficient and power consumption; right: vehicle-speed guidance for coast-down testing</figcaption></figure></div>
+  </div>
+</section>
+<section class="case" id="pyth">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">05</span>
+      <div>
+        <p class="eyebrow" data-r>Robotics · Composites</p>
+        <h2 class="h2" data-r>Autonomous Rover ‘PYTH’</h2>
+        <p class="case-tag" data-r>Accessible guidance from A to B</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Make campus navigation safer, easier, and more accessible for incoming and current students, visitors, and people with disabilities.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>55 L storage capacity minimum</li><li>100 lb expected max. payload</li><li>Operates well on indoor and outdoor terrain</li><li>Safe, accessible, and easy to maintain</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Main CAD and physical component lead</li><li>Developed rover layout, components needed, and budget constraints</li><li>Designed molds for fiberglass composites</li><li>Performed FEA and motion simulation analysis</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>Project management</li><li>CAD with SolidWorks/Fusion</li><li>CNC programming and G-code programming</li><li>System design for LiDAR compatibility</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Exploded assembly view of the PYTH autonomous tour guide and campus assistant"><img src="img/pyth-6-0.webp" width="308" height="233" alt="Exploded assembly view of the PYTH autonomous tour guide and campus assistant" loading="lazy" decoding="async"></button><figcaption>Exploded assembly view of the PYTH autonomous tour guide and campus assistant</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Front of PYTH"><img src="img/pyth-6-1.webp" width="149" height="143" alt="Front of PYTH" loading="lazy" decoding="async"></button><figcaption>Front of PYTH</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Back of PYTH"><img src="img/pyth-6-2.webp" width="149" height="143" alt="Back of PYTH" loading="lazy" decoding="async"></button><figcaption>Back of PYTH</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Removable drawer functionality"><img src="img/pyth-6-3.webp" width="191" height="151" alt="Removable drawer functionality" loading="lazy" decoding="async"></button><figcaption>Removable drawer functionality</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>The rover and its functional physical and software components serve as a stepping-off point for future projects hoping to improve accessibility at the University of the Pacific.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Composite mold design"><img src="img/pyth-6-4.webp" width="175" height="143" alt="Composite mold design" loading="lazy" decoding="async"></button><figcaption>Composite mold design</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: CNC router manufacturing mold"><img src="img/pyth-6-5.webp" width="283" height="158" alt="CNC router manufacturing mold" loading="lazy" decoding="async"></button><figcaption>CNC router manufacturing mold</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Assembled mold"><img src="img/pyth-6-6.webp" width="283" height="158" alt="Assembled mold" loading="lazy" decoding="async"></button><figcaption>Assembled mold</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: PYTH assembled on campus"><img src="img/pyth-6-7.webp" width="283" height="158" alt="PYTH assembled on campus" loading="lazy" decoding="async"></button><figcaption>PYTH assembled on campus</figcaption></figure></div>
+  </div>
+</section>
+<section class="case alt" id="turbulence">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">06</span>
+      <div>
+        <p class="eyebrow" data-r>Research · Fluid Mechanics</p>
+        <h2 class="h2" data-r>Turbulence Analysis</h2>
+        <p class="case-tag" data-r>Open-channel flow data analysis</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Use direct numerical simulation data to understand how Reynolds number affects turbulent open-channel flow.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>Large DNS datasets</li><li>Two friction Reynolds numbers requiring consistent comparison</li><li>Statistically appropriate averaging intervals</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Processed instantaneous and time-averaged DNS velocity fields</li><li>Selected statistically appropriate averaging windows using kinetic-energy data</li><li>Calculated Reynolds-stress profiles</li><li>Compared Reynolds-number scaling</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>Turbulence and fluid-mechanics analysis</li><li>Python scientific computing</li><li>Statistical post-processing of DNS data</li><li>Reynolds-stress analysis</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Instantaneous streamwise velocity u₁ on an x₃-constant plane"><img src="img/turbulence-1-2.webp" width="734" height="466" alt="Instantaneous streamwise velocity u₁ on an x₃-constant plane" loading="lazy" decoding="async"></button><figcaption>Instantaneous streamwise velocity u₁ on an x₃-constant plane</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Premultiplied streamwise velocity spectrum for Dataset 2, Reτ = 500, at several wall-normal locations"><img src="img/turbulence-1-0.webp" width="978" height="595" alt="Premultiplied streamwise velocity spectrum for Dataset 2, Reτ = 500, at several wall-normal locations" loading="lazy" decoding="async"></button><figcaption>Premultiplied streamwise velocity spectrum for Dataset 2, Reτ = 500, at several wall-normal locations</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Instantaneous streamwise velocity u₁ on an x₂-constant plane at x₂ ≈ 2094.4 m; the wall-normal gradient is clear, with low velocity near the wall"><img src="img/turbulence-1-1.webp" width="846" height="354" alt="Instantaneous streamwise velocity u₁ on an x₂-constant plane at x₂ ≈ 2094.4 m; the wall-normal gradient is clear, with low velocity near the wall" loading="lazy" decoding="async"></button><figcaption>Instantaneous streamwise velocity u₁ on an x₂-constant plane at x₂ ≈ 2094.4 m; the wall-normal gradient is clear, with low velocity near the wall</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Volume-averaged KE as a function of output step for Dataset 1; the dashed line marks the start of the averaging interval"><img src="img/turbulence-1-3.webp" width="849" height="340" alt="Volume-averaged KE as a function of output step for Dataset 1; the dashed line marks the start of the averaging interval" loading="lazy" decoding="async"></button><figcaption>Volume-averaged KE as a function of output step for Dataset 1; the dashed line marks the start of the averaging interval</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>Compared turbulent-flow behavior across two Reynolds numbers, connecting statistical, energetic, and spectral results to the underlying physics of wall-bounded turbulence.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Time-averaged streamwise velocity on an x₃-constant plane at x₃ ≈ 101.0 m, averaged over steps 30–159"><img src="img/turbulence-1-4.webp" width="753" height="468" alt="Time-averaged streamwise velocity on an x₃-constant plane at x₃ ≈ 101.0 m, averaged over steps 30–159" loading="lazy" decoding="async"></button><figcaption>Time-averaged streamwise velocity on an x₃-constant plane at x₃ ≈ 101.0 m, averaged over steps 30–159</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Comparison of premultiplied spectra for Reτ = 250 and 500 (dashed), outer-unit wavenumber"><img src="img/turbulence-1-5.webp" width="656" height="460" alt="Comparison of premultiplied spectra for Reτ = 250 and 500 (dashed), outer-unit wavenumber" loading="lazy" decoding="async"></button><figcaption>Comparison of premultiplied spectra for Reτ = 250 and 500 (dashed), outer-unit wavenumber</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Comparison of premultiplied spectra for Reτ = 250 and 500 (dashed), inner-unit wavenumber"><img src="img/turbulence-1-6.webp" width="652" height="462" alt="Comparison of premultiplied spectra for Reτ = 250 and 500 (dashed), inner-unit wavenumber" loading="lazy" decoding="async"></button><figcaption>Comparison of premultiplied spectra for Reτ = 250 and 500 (dashed), inner-unit wavenumber</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Streamwise velocity spectra at several wall-normal locations, with a κ₁⁻⁵/³ reference slope"><img src="img/turbulence-1-7.webp" width="654" height="459" alt="Streamwise velocity spectra at several wall-normal locations, with a κ₁⁻⁵/³ reference slope" loading="lazy" decoding="async"></button><figcaption>Streamwise velocity spectra at several wall-normal locations, with a κ₁⁻⁵/³ reference slope</figcaption></figure></div>
+  </div>
+</section>
+<section class="case" id="sponsor">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">07</span>
+      <div>
+        <p class="eyebrow" data-r>Leadership · Fundraising</p>
+        <h2 class="h2" data-r>Sponsorship and Outreach</h2>
+        <p class="case-tag" data-r>Managing and funding a new project</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Create a stable, supported, lasting engineering project for students at the university to learn and grow from for years to come.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>Approximately $3k in initial school funding</li><li>Total project costs exceeding $60,000</li><li>Interdisciplinary/diverse part and funding needs</li><li>Limited history and visibility as a new org.</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>As team treasurer and Vice President, raised $65k+ value in monetary and part donations</li><li>Made managerial and technical changes to reduce initial project cost estimate by ~$20k</li><li>Built relationships with companies and external supporters</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>Budget and people management</li><li>Graphic design and team branding</li><li>Proposal development</li><li>Sponsorship outreach and networking</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Team members and I rented a U-Haul to collect our largest donation secured to date: 92 m² of carbon fiber"><img src="img/sponsor-3-4.webp" width="849" height="474" alt="Team members and I rented a U-Haul to collect our largest donation secured to date: 92 m² of carbon fiber" loading="lazy" decoding="async"></button><figcaption>Team members and I rented a U-Haul to collect our largest donation secured to date: 92 m² of carbon fiber</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Egress scrutineering station; an example of one of many scrutineering stations overseen by me at both competitions"><img src="img/sponsor-3-0.webp" width="993" height="699" alt="Egress scrutineering station; an example of one of many scrutineering stations overseen by me at both competitions" loading="lazy" decoding="async"></button><figcaption>Egress scrutineering station; an example of one of many scrutineering stations overseen by me at both competitions</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Promotional materials designed for member recruitment and sponsor outreach"><img src="img/sponsor-3-1.webp" width="849" height="474" alt="Promotional materials designed for member recruitment and sponsor outreach" loading="lazy" decoding="async"></button><figcaption>Promotional materials designed for member recruitment and sponsor outreach</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Website and crowdfunding pages developed to promote the project"><img src="img/sponsor-3-2.webp" width="849" height="474" alt="Website and crowdfunding pages developed to promote the project" loading="lazy" decoding="async"></button><figcaption>Website and crowdfunding pages developed to promote the project</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>Expanded the team&#x27;s resources far beyond its initial university funding, securing $65,000+ in combined monetary and in-kind support, enabling continued development of the Pacific Solar Car.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Project budget sheet used to estimate and manage major subsystem costs"><img src="img/sponsor-3-3.webp" width="849" height="474" alt="Project budget sheet used to estimate and manage major subsystem costs" loading="lazy" decoding="async"></button><figcaption>Project budget sheet used to estimate and manage major subsystem costs</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Sponsor and partner logos displayed on the 2025 Pacific Solar Car"><img src="img/sponsor-3-5.webp" width="849" height="474" alt="Sponsor and partner logos displayed on the 2025 Pacific Solar Car" loading="lazy" decoding="async"></button><figcaption>Sponsor and partner logos displayed on the 2025 Pacific Solar Car</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Student trip, organized by me, to industry partner facility, Applied Aerospace Structures Corp."><img src="img/sponsor-3-6.webp" width="849" height="474" alt="Student trip, organized by me, to industry partner facility, Applied Aerospace Structures Corp." loading="lazy" decoding="async"></button><figcaption>Student trip, organized by me, to industry partner facility, Applied Aerospace Structures Corp.</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: 2023 student meeting led by me, the other project manager, and two technical leads"><img src="img/sponsor-3-7.webp" width="849" height="474" alt="2023 student meeting led by me, the other project manager, and two technical leads" loading="lazy" decoding="async"></button><figcaption>2023 student meeting led by me, the other project manager, and two technical leads</figcaption></figure></div>
+  </div>
+</section>
+<section class="case alt" id="hackathon">
+  <div class="wrap">
+    <header class="case-head">
+      <span class="big-idx" aria-hidden="true">08</span>
+      <div>
+        <p class="eyebrow" data-r>Competition · 2nd Place</p>
+        <h2 class="h2" data-r>H2O Hackathon Project</h2>
+        <p class="case-tag" data-r>Theme: Hack the Flood</p>
+      </div>
+    </header>
+    <div class="spec">
+      <div data-r><h4>The challenge</h4><p>Develop and deliver a complete multimedia information campaign within an eight-hour countywide flood-themed hackathon.</p></div>
+      <div data-r style="--d:.08s"><h4>Design constraints</h4><ul><li>Eight-hour project timeline</li><li>Promotional material and implementation plan to be presented to judges live</li><li>Rapid division of responsibilities</li></ul></div>
+      <div data-r style="--d:.16s" class="role"><h4>My role</h4><ul><li>Led the multimedia project team; coordinated the team’s concept, workflow, and final presentation</li><li>Compiled final presentation and materials</li><li>Served as primary presenter/campaign promoter</li></ul></div>
+      <div data-r style="--d:.24s"><h4>Methods, tools &amp; skills</h4><ul><li>Rapid project management</li><li>Public speaking and presenting</li><li>Creative problem solving</li><li>Multimedia communication and production</li></ul><p class="status"><b>Status</b> Completed</p></div>
+    </div>
+    <div class="gallery"><figure class="tile lead" data-r><button class="zoom" aria-label="Enlarge: Our five-person team, composed of Pacific Solar Car members, accepting the second-place award for the multimedia competition"><img src="img/hackathon-8-1.webp" width="595" height="262" alt="Our five-person team, composed of Pacific Solar Car members, accepting the second-place award for the multimedia competition" loading="lazy" decoding="async"></button><figcaption>Our five-person team, composed of Pacific Solar Car members, accepting the second-place award for the multimedia competition</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Article about the countywide competition and its winners"><img src="img/hackathon-8-0.webp" width="331" height="233" alt="Article about the countywide competition and its winners" loading="lazy" decoding="async"></button><figcaption>Article about the countywide competition and its winners</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: H2O Hackathon promotional material and logo"><img src="img/hackathon-8-2.webp" width="283" height="255" alt="H2O Hackathon promotional material and logo" loading="lazy" decoding="async"></button><figcaption>H2O Hackathon promotional material and logo</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Team members following our second-place finish"><img src="img/hackathon-8-3.webp" width="283" height="268" alt="Team members following our second-place finish" loading="lazy" decoding="async"></button><figcaption>Team members following our second-place finish</figcaption></figure><div class="tile outcome" data-r><p class="eyebrow">Project outcome</p><p>The team donated the $1,500 prize to the Pacific Solar Car project, helping reduce financial barriers for students participating in future engineering projects.</p></div><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: H2O Hackathon promotional material"><img src="img/hackathon-8-4.webp" width="283" height="158" alt="H2O Hackathon promotional material" loading="lazy" decoding="async"></button><figcaption>H2O Hackathon promotional material</figcaption></figure></div>
+  </div>
+</section>
+<section class="recog dark" id="recognition">
+  <div class="wrap">
+    <p class="eyebrow" data-r>Leadership &amp; Recognition · 2021–2026</p>
+    <h2 class="h2" data-r>Recognized for <span class="grad">perseverance.</span></h2>
+    <p class="lede" data-r>Contributed to the growth and visibility of engineering programs through technical leadership, team development, public representation, and sustained project involvement.</p>
+    <div class="recog-grid">
+      <div class="glass" data-r><h4>Recognition highlights</h4><ul><li>Merit-based academic scholarships</li><li>Leadership in multidisciplinary engineering projects</li><li>University and media recognition</li><li>Competition awards and team achievement</li></ul></div>
+      <div class="glass" data-r style="--d:.08s"><h4>Leadership contributions</h4><ul><li>Helped lead the development and growth of the Pacific Solar Car program</li><li>Represented student engineering initiatives in university media and promotional features</li><li>Supported team organization, technical development, and competition preparation</li><li>Contributed to a team culture centered on persistence, collaboration, and continuous improvement</li></ul></div>
+      <div class="glass" data-r style="--d:.16s"><h4>Leadership skills</h4><ul><li>Technical and project leadership</li><li>Team coordination and mentoring</li><li>Public speaking and communication</li><li>Fundraising and organizational development</li><li>Cross-disciplinary collaboration</li></ul></div>
+      <div class="glass" data-r style="--d:.24s"><h4>Other appointments</h4><ul><li>Appointed by the University of the Pacific Dean of Engineering to serve on the Dean’s Student Leadership Council</li><li>Represented engineering students and their interests as a liaison to university leadership</li></ul></div>
+    </div>
+    <div class="gallery four"><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: The Solar Car Project and I are featured in the promotion of new makerspace"><img src="img/recognition-9-0.webp" width="109" height="133" alt="The Solar Car Project and I are featured in the promotion of new makerspace" loading="lazy" decoding="async"></button><figcaption>The Solar Car Project and I are featured in the promotion of new makerspace</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: University of the Pacific media team writes article on the solar car team winning an award at 2025 competition"><img src="img/recognition-9-1.webp" width="155" height="141" alt="University of the Pacific media team writes article on the solar car team winning an award at 2025 competition" loading="lazy" decoding="async"></button><figcaption>University of the Pacific media team writes article on the solar car team winning an award at 2025 competition</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: 2025 Perseverance Award; Award presented to teams that demonstrate exceptional perseverance in overcoming major obstacles"><img src="img/recognition-9-2.webp" width="206" height="158" alt="2025 Perseverance Award; Award presented to teams that demonstrate exceptional perseverance in overcoming major obstacles" loading="lazy" decoding="async"></button><figcaption>2025 Perseverance Award; Award presented to teams that demonstrate exceptional perseverance in overcoming major obstacles</figcaption></figure><figure class="tile" data-r><button class="zoom" aria-label="Enlarge: Pacific Solar Car team with a competition judge after receiving the award at FSGP 2025"><img src="img/recognition-9-3.webp" width="283" height="158" alt="Pacific Solar Car team with a competition judge after receiving the award at FSGP 2025" loading="lazy" decoding="async"></button><figcaption>Pacific Solar Car team with a competition judge after receiving the award at FSGP 2025</figcaption></figure></div>
+    <h3 class="h3" data-r>Merit awards, scholarships &amp; fellowships</h3>
+    <div class="gallery two"><figure class="tile letter" data-r><button class="zoom" aria-label="Enlarge: Award letter from the University of the Pacific notifying me I was selected for the Provost Merit Award valued at $15,000"><img src="img/recognition-9-4.webp" width="283" height="188" alt="Award letter from the University of the Pacific notifying me I was selected for the Provost Merit Award valued at $15,000" loading="lazy" decoding="async"></button><figcaption>Award letter from the University of the Pacific notifying me I was selected for the Provost Merit Award valued at $15,000</figcaption></figure><figure class="tile letter" data-r><button class="zoom" aria-label="Enlarge: Letter from Columbia University notifying me I was selected to be a Dean’s MS Academic Excellence Fellow ($15,000)"><img src="img/recognition-9-5.webp" width="270" height="345" alt="Letter from Columbia University notifying me I was selected to be a Dean’s MS Academic Excellence Fellow ($15,000)" loading="lazy" decoding="async"></button><figcaption>Letter from Columbia University notifying me I was selected to be a Dean’s MS Academic Excellence Fellow ($15,000)</figcaption></figure></div>
+  </div>
+</section>
+<section class="exp" id="experience">
+  <div class="wrap">
+    <p class="eyebrow" data-r>Experience</p>
+    <h2 class="h2" data-r>From the test cell<br><span class="muted">to the team garage.</span></h2>
+    <ol class="timeline"><li data-r><time>Jan – Aug 2024</time><div><h3>Powertrain Engineering Intern</h3><p class="org">Mercedes-Benz Research &amp; Development</p><ul><li>Supported diesel/gasoline/AMG powertrain validation programs, collecting and analyzing engine and emissions data to help teams more accurately review designs and nominal/effective part performance</li><li>Utilized Python for data analysis, practiced design optimization, and formulated competitor reports</li><li>Developed protocols for emerging test metrics in a project later selected for continuation by the parent test team</li></ul></div></li><li data-r><time>2021 – 2025</time><div><h3>Vice President, Treasurer · Pacific Solar Car</h3><p class="org">University of the Pacific</p><ul><li>Co-founded the first solar car team at University of the Pacific, significantly increasing student opportunities</li><li>Managed teams, events, funding/purchasing, sponsorship acquisition ($75,000+), and community outreach</li></ul></div></li><li data-r><time>2021 – 2025</time><div><h3>Aerodynamics Chief Officer · Pacific Solar Car</h3><p class="org">University of the Pacific</p><ul><li>Optimized vehicle design (air foils, nose cone, battery pack ventilation, motor cooling methods, subframe, and suspension) via CAD, FEA, and CFD analysis — reducing drag by 15% and saving 400+ hrs in manufacturing time</li><li>Manufactured carbon fiber, fiberglass, polycarbonate, aluminum, steel, and 3D printed parts</li></ul></div></li><li data-r><time>2022 – 2024</time><div><h3>Engineering Support Tutor · MESA</h3><p class="org">University of the Pacific</p><ul><li>Provided academic support to students; tutored Calculus, Physics, Statics, Dynamics, Thermodynamics, Engineering Ethics, and more</li></ul></div></li><li data-r><time>June 2023</time><div><h3>Electric Vehicle Internship · School of Engineering and Computer Science</h3><p class="org">University of the Pacific</p><ul><li>Selected for special opportunity: paid research on EV topics &amp; designed vehicle fittings to support a new project</li></ul></div></li><li data-r><time>2022 – 2023</time><div><h3>Vice President · ASME &amp; FSAE</h3><p class="org">University of the Pacific</p><ul><li>Honed project management and conflict resolution skills; sourced grants and distributed tasks and funds</li><li>Researched and worked on a combustion engine vehicle while expanding campus presence</li></ul></div></li></ol>
+    <div class="volunteer" data-r>
+      <h4>Volunteer</h4>
+      <p><b>Gila River Indian Reservation Tutoring</b> — Provided academic support to indigenous youth.</p>
+      <p><b>MESA Day Judge &amp; Mentor</b> — Helped mentor and judge at a high school and middle school academic competition.</p>
+    </div>
+  </div>
+</section>
+<section class="skills alt" id="skills">
+  <div class="wrap">
+    <p class="eyebrow" data-r>Skills</p>
+    <h2 class="h2" data-r>Toolkit.</h2>
+    <div class="skill-grid"><div class="skill" data-r style="--d:0.00s"><h4>Computer Aided Design</h4><ul><li><span>SolidWorks 3D &amp; Flow Simulation</span><em>4+ yrs</em><i style="--w:0.90"></i></li><li><span>ANSYS Workbench &amp; Fluent</span><em>3+ yrs</em><i style="--w:0.70"></i></li></ul></div><div class="skill" data-r style="--d:0.08s"><h4>Engineering Drawing</h4><ul><li><span>Drafting &amp; isometric drawing</span><em>5+ yrs</em><i style="--w:1.00"></i></li><li><span>Digital drafting</span><em>4+ yrs</em><i style="--w:0.90"></i></li></ul></div><div class="skill" data-r style="--d:0.16s"><h4>Manufacturing</h4><ul><li><span>Carbon fiber / fiberglass</span><em>4+ yrs</em><i style="--w:0.90"></i></li><li><span>Composite mold-making</span><em>4+ yrs</em><i style="--w:0.90"></i></li><li><span>Cutting / prepping metal</span><em>3 yrs</em><i style="--w:0.60"></i></li><li><span>Laser-cutting &amp; 3D printing</span><em>3 yrs</em><i style="--w:0.60"></i></li></ul></div><div class="skill" data-r style="--d:0.00s"><h4>Programming</h4><ul><li><span>C/C++</span><em>2 yrs</em><i style="--w:0.40"></i></li><li><span>MATLAB</span><em>2 yrs</em><i style="--w:0.40"></i></li><li><span>Mechatronics</span><em>1 yrs</em><i style="--w:0.20"></i></li><li><span>Python — certification in progress</span><em></em><i style="--w:0.30"></i></li></ul></div><div class="skill" data-r style="--d:0.08s"><h4>Vehicle Diagnostics &amp; Org. Tools</h4><ul><li><span>ETAS INCA</span><em>1 yrs</em><i style="--w:0.20"></i></li><li><span>DTS Monaco</span><em>1 yrs</em><i style="--w:0.20"></i></li><li><span>SAP PiT</span><em>1 yrs</em><i style="--w:0.20"></i></li></ul></div><div class="skill" data-r style="--d:0.16s"><h4>Microsoft Tools</h4><ul><li><span>Microsoft Office Suite</span><em>5+ yrs</em><i style="--w:1.00"></i></li></ul></div>
+      <div class="skill" data-r style="--d:.16s"><h4>Languages</h4><div class="lang"><span>English</span><em>Fluent</em><i style="--w:1"></i></div><div class="lang"><span>Mandarin</span><em>Conversational</em><i style="--w:0.45"></i></div><div class="lang"><span>Spanish</span><em>Conversational</em><i style="--w:0.45"></i></div></div>
+    </div>
+    <div class="soft" data-r><span>Leadership</span><span>Risk management</span><span>Communication</span><span>Adaptability</span><span>Mentoring</span><span>Conflict resolution</span></div>
+  </div>
+</section>
+<section class="edu" id="education">
+  <div class="wrap edu-grid">
+    <div>
+      <p class="eyebrow" data-r>Education</p>
+      <h2 class="h2" data-r>Columbia.<br><span class="muted">By way of the Pacific.</span></h2>
+      <div class="degrees">
+        <div class="deg" data-r><span class="yr">2026</span><div><h3>M.S. Mechanical Engineering</h3><p>Columbia University · Dean’s MS Academic Excellence Fellow</p></div></div>
+        <div class="deg" data-r style="--d:.08s"><span class="yr">2025</span><div><h3>B.S. Mechanical Engineering &amp; Applied Mathematics</h3><p>University of the Pacific · Provost Merit Award</p></div></div>
+      </div>
+      <p class="lede" data-r>Graduate study concentrated in propulsion, thermal-fluid sciences, machine dynamics, and analysis.</p>
+      <div class="courses">
+        <div data-r><h4>Propulsion, thermal &amp; fluid science</h4><ul><li>Intro to Combustion</li><li>Mechanics and Thermodynamics of Propulsion</li><li>Advanced Heat Transfer</li><li>Advanced Thermodynamics</li><li>Turbulence Modeling and Theory</li></ul></div>
+        <div data-r style="--d:.08s"><h4>Dynamics, autonomous systems &amp; design</h4><ul><li>Space Vehicle Dynamics</li><li>Intro to Robotics</li><li>Human Centered Design &amp; Innovation</li></ul></div>
+        <div data-r style="--d:.16s"><h4>Advanced mathematical foundations</h4><ul><li>Modern Analysis</li><li>Numerical Analysis</li><li>Vector Analysis</li></ul><p class="note">Coursework supporting first-principles modeling, numerical methods, and engineering analysis.</p></div>
+      </div>
+    </div>
+    <figure class="campus" data-r><img src="img/edu-campus.webp" width="345" height="796" alt="Columbia University’s Low Library and University of the Pacific’s Burns Tower" loading="lazy" decoding="async"></figure>
+  </div>
+</section></main>
+<footer class="contact dark" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" data-r>Contact</p>
+    <h2 class="mega" data-r>Let’s build something<br><span class="grad">that moves.</span></h2>
+    <div class="cta" data-r>
+      <a class="btn primary" href="mailto:ariana.desai@outlook.com">ariana.desai@outlook.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/ariana-desai" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <div class="foot"><span>© 2026 Ariana Desai</span><span>References available upon request</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+<dialog class="lightbox" aria-label="Image viewer">
+  <button class="close" aria-label="Close">✕</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>
+<script>(()=>{
+const d=document,root=d.documentElement,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;root.classList.remove('no-js');
+/* reveal on scroll */
+const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.querySelector('[data-count]'))count(e.target)}},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+d.querySelectorAll('[data-r]').forEach(el=>io.observe(el));
+/* count-up */
+function count(el){const n=el.querySelector('[data-count]'),to=+n.dataset.count;if(reduce)return;const t0=performance.now(),dur=1600;
+  (function f(t){const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,4);n.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(f)})(t0)}
+/* spotlight on cards */
+d.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+/* scroll: progress bar, nav theme, timeline fill, active link */
+const nav=d.querySelector('.nav'),bar=d.querySelector('.progress'),tl=d.querySelector('.timeline'),darks=[...d.querySelectorAll('.dark')],
+  links=[...d.querySelectorAll('.links a')],targets=links.map(a=>d.querySelector(a.getAttribute('href')));
+let tick=false;
+function onScroll(){tick=false;const y=scrollY,h=root.scrollHeight-innerHeight;bar.style.setProperty('--sp',(y/h).toFixed(4));
+  const onDark=darks.some(s=>{const r=s.getBoundingClientRect();return r.top<=26&&r.bottom>=26});nav.classList.toggle('on-dark',onDark);
+  if(tl){const r=tl.getBoundingClientRect();tl.style.setProperty('--fill',Math.max(0,Math.min(1,(innerHeight*.6-r.top)/r.height)).toFixed(3))}
+  let cur=-1;targets.forEach((t,i)=>{if(t&&t.getBoundingClientRect().top<innerHeight*.4)cur=i});
+  links.forEach((a,i)=>a.classList.toggle('active',i===cur))}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
+/* lightbox */
+const lb=d.querySelector('.lightbox'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption');
+d.addEventListener('click',e=>{const b=e.target.closest('.zoom');if(!b)return;const img=b.querySelector('img');
+  const open=()=>{li.src=img.currentSrc||img.src;li.alt=img.alt;lc.textContent=img.alt;lb.showModal()};
+  d.startViewTransition&&!reduce?d.startViewTransition(open):open()});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.close'))lb.close()});
+})();
+</script>
+</body>
+</html>
